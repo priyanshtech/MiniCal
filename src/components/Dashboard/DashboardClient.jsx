@@ -139,7 +139,7 @@ export default function DashboardClient({ user }) {
 
     const handleUpdateTask = useCallback(async (updatedTask) => {
         const originalTasks = [...tasks];
-        setTasks(prev => prev.map(task => task.id === updatedTask.id ? { ...task, ...updatedTask } : task));
+        
         setShowEditTaskForm(false);
 
         try {
